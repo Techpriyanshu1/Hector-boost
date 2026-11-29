@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HECTOR</string>
+    <string name="app_subtitle">SYSTEM COMMAND CENTER</string>
+    <string name="threat_intel_unavailable">Offline threat intelligence unavailable – results are limited.</string>
+    <string name="package_visibility_disclosure">HECTOR uses package visibility strictly on-device to inventory installed applications, inspect permissions and metadata, and support your important-app gaming list. No app lists are uploaded.</string>
+    <string name="android_uninstall_note">Android requires user confirmation to uninstall, disable, or force-stop third-party apps. HECTOR never performs silent removals.</string>
+    <string name="whatsapp_oppo_note">WhatsApp call and message delivery during Gaming Mode depends on Android and OPPO ColorOS notification channel and DND priority settings.</string>
+</resources>

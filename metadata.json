@@ -1,0 +1,6 @@
+{
+  "name": "HECTOR",
+  "description": "HECTOR – Ultimate Android Phone Manager for real-time system health telemetry, APK & permission security scanning, application management, gaming focus mode, and SAF storage inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
